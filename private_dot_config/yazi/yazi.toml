@@ -1,0 +1,9 @@
+[opener]
+edit = [
+  { run = 'hx "$@"', block = true },
+]
+
+[open]
+rules = [
+  { name = "*", use = "edit" },
+]
